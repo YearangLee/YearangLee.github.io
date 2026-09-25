@@ -6,7 +6,7 @@ main:
     conference: Conference on Neural Information Processing Systems <strong>(NeurIPS)</strong>, 2026.
     # pdf: https://
     # code: https://github.com/
-    # image: ./assets/img/.png
+    image: ./assets/img/EG-DEM.png
 
   - title: "TF-CADE: Foreground-Concentrated Text-Video Alignment for Zero-Shot Temporal Action Detection"
     authors: <strong>Yearang Lee</strong>, Ho-Joong Kim, and Seong-Whan Lee* (*Corresponding authors)
