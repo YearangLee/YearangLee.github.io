@@ -1,5 +1,13 @@
 main:
 
+  - title: "Evidence Guided Dual Expert Memory with Joint Routing for VLLMs Online Correction"
+    authors: Lintong Zhang, <strong>Yearang Lee</strong>, and Seong-Whan Lee* (*Corresponding authors)
+    conference_short: NeurIPS
+    conference: Conference on Neural Information Processing Systems <strong>(NeurIPS)</strong>, 2026.
+    # pdf: https://
+    # code: https://github.com/
+    # image: ./assets/img/.png
+
   - title: "TF-CADE: Foreground-Concentrated Text-Video Alignment for Zero-Shot Temporal Action Detection"
     authors: <strong>Yearang Lee</strong>, Ho-Joong Kim, and Seong-Whan Lee* (*Corresponding authors)
     conference_short: CVPR

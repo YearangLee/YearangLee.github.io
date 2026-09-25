@@ -19,8 +19,9 @@ More recently, my research has expanded toward **multimodal alignment, reasoning
 
 ## News
 
-- **[Feb. 2026]** My paper has been accepted by ***CVPR 2026*** (<span style="color:#cc0000;">*Highlight*</span>)! 🎉
-- **[Feb. 2025]** Our paper has been accepted by ***CVPR 2025***! 🎉
+- **[Sept. 2026]** One paper has been accepted by ***NeurIPS 2026***! 🎉
+- **[Feb. 2026]** One paper has been accepted by ***CVPR 2026*** (<span style="color:#cc0000;">*Highlight*</span>)! 🎉
+- **[Feb. 2025]** One paper has been accepted by ***CVPR 2025***! 🎉
 - **[Sept. 2024]** My first paper has been accepted by ***NeurIPS 2024***! 🎉
 - **[Mar. 2024]** I started my Ph.D. at Korea University.
 
