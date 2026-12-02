@@ -7,15 +7,14 @@ layout: homepage
 I am a third-year Ph.D. student in the department of Artificial Intelligence (AI) at Korea University, advised by [Prof. Seong-Whan Lee](http://pr.korea.ac.kr/). 
 Prior to joining Korea University, I worked as an AI researcher at the research department of the [POSTECH Institute of AI](https://piai.postech.ac.kr). 
 
-My research interests include computer vision, video understanding, and multimodal learning.
-I have worked on video understanding tasks such as temporal action detection and video-language learning, with a particular focus on bridging the gap between visual and textual representations through multimodal alignment. 
-More recently, my research has expanded toward **multimodal alignment, reasoning, and adaptation** in multimodal large language models.
+My research interests focus on **Multimodal Large Language Models (MLLMs), Video Understanding, and Vision-Language Learning**.
+My current research aims to enhance the reasoning capabilities and inference efficiency of MLLMs through inference-time optimization and post-training.
+Building on my previous research in video understanding, zero-shot learning, and cross-modal alignment, I aim to develop more efficient, adaptive, and generalizable multimodal AI systems.
 
 ## Research Interests
 
-- **Computer Vision & Machine Learning:** visual grounding, zero-shot learning
-- **Video Understanding:** temporal action detection, video-language learning
-- **Multimodal Large Language Models:** multimodal alignment, test-time adaptation
+- **Multimodal Large Language Models (MLLMs):** Multimodal Reasoning, Inference-Time Optimization, Post-Training
+- **Video Understanding & Vision-Language Learning:** Temporal Action Detection, Zero-Shot Learning, Cross-Modal Alignment
 
 ## News
 
